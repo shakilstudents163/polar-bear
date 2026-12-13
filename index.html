@@ -1,132 +1,358 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Polar Bear</title>
+<title>Astron Education | Polar Bear Physics Olympiad</title>
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f2f5fa;
-            margin: 0;
-            padding: 0;
-            color: #263445;
-        }
+<style>
 
-        header {
-            background: #163a66;
-            color: white;
-            text-align: center;
-            padding: 30px 15px;
-        }
+* {
+    box-sizing: border-box;
+}
 
-        main {
-            max-width: 700px;
-            margin: 30px auto;
-            padding: 20px;
-        }
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f3f6fb;
+    color: #263445;
+    line-height: 1.6;
+}
 
-        .section {
-            background: white;
-            padding: 25px;
-            margin-bottom: 20px;
-            border-radius: 12px;
-            box-shadow: 0 2px 10px #00000010;
-        }
+/* HEADER */
 
-        h2 {
-            color: #163a66;
-        }
+header {
+    background: #102c4d;
+    color: white;
+    text-align: center;
+    padding: 45px 15px;
+}
 
-        a.button {
-            display: inline-block;
-            background: #1769aa;
-            color: white;
-            text-decoration: none;
-            padding: 12px 22px;
-            border-radius: 6px;
-            margin-top: 10px;
-        }
+header h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+    margin: 0;
+}
 
-        a.button:hover {
-            background: #104c80;
-        }
+header h3 {
+    color: #a9d4ff;
+    margin: 8px 0 20px;
+    letter-spacing: 1px;
+}
 
-        footer {
-            text-align: center;
-            padding: 20px;
-            color: #666;
-        }
-    </style>
+header p {
+    color: #e1eaf5;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #19456e;
+    text-align: center;
+    padding: 13px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 14px;
+}
+
+/* MAIN */
+
+main {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.intro h2 {
+    color: #163a66;
+}
+
+/* CATEGORY */
+
+.category {
+    margin-bottom: 45px;
+}
+
+.category-title {
+    color: #163a66;
+    border-left: 5px solid #2584c7;
+    padding-left: 15px;
+    margin-bottom: 20px;
+}
+
+/* PROBLEM CARD */
+
+.problem {
+    background: white;
+    padding: 23px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0000000d;
+}
+
+.problem h3 {
+    color: #163a66;
+    margin-top: 0;
+}
+
+.problem p {
+    color: #596779;
+}
+
+/* BUTTONS */
+
+.button {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin: 7px 7px 0 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.video {
+    background: #1769aa;
+    color: white;
+}
+
+.worksheet {
+    background: #16834c;
+    color: white;
+}
+
+.button:hover {
+    opacity: 0.85;
+}
+
+/* FOOTER */
+
+footer {
+    background: #102c4d;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .problem {
+        padding: 18px;
+    }
+
+}
+
+</style>
+
 </head>
 
 <body>
 
+<!-- WEBSITE HEADER -->
+
 <header>
-    <h1>My Learning Page</h1>
-    <p>Watch. Download. Practice.</p>
+
+    <h1>ASTRON EDUCATION</h1>
+
+    <h3>POLAR BEAR PHYSICS OLYMPIAD</h3>
+
+    <p>
+        Think. Explore. Solve.
+    </p>
+
+    <p>
+        Learn Physics through problems,
+        solutions and practice.
+    </p>
+
 </header>
 
-<main>
 
-    <div class="section">
-        <h2>Chapter 01: Practice Test</h2>
+<!-- NAVIGATION -->
+
+<nav>
+
+    <a href="#home">Home</a>
+
+    <a href="#bdpho">BdPhO</a>
+
+    <a href="#indian">Indian Olympiad</a>
+
+</nav>
+
+
+<main id="home">
+
+    <div class="intro">
+
+        <h2>Physics Olympiad Solutions</h2>
+
         <p>
-            Watch the solution video and understand
-            the questions before attempting the test.
+            Explore challenging Physics problems,
+            watch detailed video solutions and
+            download worksheets for practice.
         </p>
 
-        <a class="button"
-           href="https://youtu.be/ZbrufHI9l7o?si=gIhdi57O8FpE9Mki"
-           target="_blank">
-           Watch Solution Video
-        </a>
-    </div>
-
-    <div class="section">
-        <h2>Download the Test Paper</h2>
-        <p>
-            Download the PDF test paper.
-            Solve all the questions yourself.
-        </p>
-
-        <a class="button"
-           href="https://drive.google.com/file/d/1QfPHMfhUksO9urwcKFJkOttEhyGlRZWY/view?usp=drive_link"
-           download>
-           Download Test Paper (PDF)
-        </a>
     </div>
 
 
-<div class="section">
-    <h2>Chapter 02: Geometry</h2>
+    <!-- BANGLADESH PHYSICS OLYMPIAD -->
 
-    <p>Watch the second solution video.</p>
+    <section class="category" id="bdpho">
 
-    <a class="button"
-       href="YOUR_SECOND_VIDEO_LINK"
-       target="_blank">
-       Watch Video 2
-    </a>
+        <h2 class="category-title">
+            Bangladesh Physics Olympiad (BdPhO)
+        </h2>
 
-    <p>Download the second test paper.</p>
+        <h3>National Round</h3>
 
-    <a class="button"
-       href="test-paper-2.pdf"
-       download>
-       Download Test Paper 2
-    </a>
-</div>
 
-    
+        <!-- PROBLEM 01 -->
+
+        <div class="problem">
+
+            <h3>Problem 01</h3>
+
+            <p>
+                Watch the complete solution
+                and download the problem worksheet.
+            </p>
+
+            <a class="button video"
+               href="https://youtu.be/ZbrufHI9l7o"
+               target="_blank"
+               rel="noopener">
+               ▶ Watch Video Solution
+            </a>
+
+            <a class="button worksheet"
+               href="https://drive.google.com/file/d/1QfPHMfhUksO9urwcKFJkOttEhyGlRZWY/view"
+               target="_blank"
+               rel="noopener">
+               ↓ View Worksheet PDF
+            </a>
+
+        </div>
+
+
+        <!-- ADD MORE BDPHO PROBLEMS BELOW -->
+
+        <div class="problem">
+
+            <h3>Problem 02</h3>
+
+            <p>
+                Add problem description here.
+            </p>
+
+            <a class="button video"
+               href="YOUR_VIDEO_LINK"
+               target="_blank"
+               rel="noopener">
+               ▶ Watch Video Solution
+            </a>
+
+            <a class="button worksheet"
+               href="YOUR_PDF_LINK"
+               target="_blank"
+               rel="noopener">
+               ↓ View Worksheet PDF
+            </a>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- INDIAN PHYSICS OLYMPIAD -->
+
+    <section class="category" id="indian">
+
+        <h2 class="category-title">
+            Indian Physics Olympiad
+        </h2>
+
+        <h3>Previous Year Problems and Solutions</h3>
+
+
+        <!-- INDIAN OLYMPIAD PROBLEM 01 -->
+
+        <div class="problem">
+
+            <h3>Problem 01</h3>
+
+            <p>
+                Add the problem description here.
+            </p>
+
+            <a class="button video"
+               href="YOUR_VIDEO_LINK"
+               target="_blank"
+               rel="noopener">
+               ▶ Watch Video Solution
+            </a>
+
+            <a class="button worksheet"
+               href="YOUR_PDF_LINK"
+               target="_blank"
+               rel="noopener">
+               ↓ View Worksheet PDF
+            </a>
+
+        </div>
+
+
+        <!-- ADD MORE INDIAN OLYMPIAD PROBLEMS BELOW -->
+
+
+    </section>
+
+
 </main>
 
+
+<!-- FOOTER -->
+
 <footer>
-    <p>My Learning Page | Learn and Practice</p>
+
+    <h3>ASTRON EDUCATION</h3>
+
+    <p>Polar Bear Physics Olympiad</p>
+
+    <p>
+        Inspiring the next generation of physicists.
+    </p>
+
 </footer>
+
 
 </body>
 </html>
