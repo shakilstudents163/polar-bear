@@ -1,7 +1,6 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,20 +8,16 @@
 <title>Astron Education | Polar Bear Physics Olympiad</title>
 
 <style>
-
 * {
     box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, sans-serif;
     margin: 0;
+    font-family: Arial, sans-serif;
     background: #f3f6fb;
     color: #263445;
-    line-height: 1.6;
 }
-
-/* HEADER */
 
 header {
     background: #102c4d;
@@ -34,39 +29,28 @@ header {
 header h1 {
     font-size: 32px;
     letter-spacing: 2px;
-    margin: 0;
 }
 
-header h3 {
+header h2 {
     color: #a9d4ff;
-    margin: 8px 0 20px;
-    letter-spacing: 1px;
+    font-size: 18px;
 }
-
-header p {
-    color: #e1eaf5;
-}
-
-/* NAVIGATION */
 
 nav {
     background: #19456e;
+    padding: 15px;
     text-align: center;
-    padding: 13px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 0 12px;
-    font-size: 14px;
+    margin: 0 15px;
 }
 
-/* MAIN */
-
 main {
-    max-width: 950px;
-    margin: 30px auto;
+    max-width: 900px;
+    margin: 35px auto;
     padding: 15px;
 }
 
@@ -79,280 +63,101 @@ main {
     color: #163a66;
 }
 
-/* CATEGORY */
-
-.category {
-    margin-bottom: 45px;
-}
-
-.category-title {
-    color: #163a66;
-    border-left: 5px solid #2584c7;
-    padding-left: 15px;
-    margin-bottom: 20px;
-}
-
-/* PROBLEM CARD */
-
-.problem {
+.card {
     background: white;
-    padding: 23px;
-    margin-bottom: 20px;
+    padding: 28px;
+    margin-bottom: 22px;
     border-radius: 12px;
-    box-shadow: 0 3px 12px #0000000d;
+    box-shadow: 0 3px 12px #00000010;
 }
 
-.problem h3 {
+.card h2 {
     color: #163a66;
-    margin-top: 0;
 }
 
-.problem p {
-    color: #596779;
-}
-
-/* BUTTONS */
-
-.button {
+.card a {
     display: inline-block;
-    padding: 10px 18px;
-    border-radius: 6px;
-    text-decoration: none;
-    margin: 7px 7px 0 0;
-    font-size: 14px;
-    font-weight: bold;
-}
-
-.video {
     background: #1769aa;
     color: white;
+    text-decoration: none;
+    padding: 11px 20px;
+    border-radius: 6px;
+    margin-top: 10px;
 }
 
-.worksheet {
-    background: #16834c;
-    color: white;
+.card a:hover {
+    background: #104c80;
 }
-
-.button:hover {
-    opacity: 0.85;
-}
-
-/* FOOTER */
 
 footer {
     background: #102c4d;
     color: white;
     text-align: center;
-    padding: 25px 10px;
-    margin-top: 40px;
-}
-
-footer p {
-    margin: 5px;
-}
-
-@media (max-width: 600px) {
-
-    header h1 {
-        font-size: 25px;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 5px;
-    }
-
-    .problem {
-        padding: 18px;
-    }
-
+    padding: 25px;
 }
 
 </style>
-
 </head>
 
 <body>
 
-<!-- WEBSITE HEADER -->
-
 <header>
-
     <h1>ASTRON EDUCATION</h1>
-
-    <h3>POLAR BEAR PHYSICS OLYMPIAD</h3>
-
-    <p>
-        Think. Explore. Solve.
-    </p>
-
-    <p>
-        Learn Physics through problems,
-        solutions and practice.
-    </p>
-
+    <h2>POLAR BEAR PHYSICS OLYMPIAD</h2>
+    <p>Explore Physics. Challenge Yourself. Excel.</p>
 </header>
 
-
-<!-- NAVIGATION -->
-
 <nav>
-
-    <a href="#home">Home</a>
-
-    <a href="#bdpho">BdPhO</a>
-
-    <a href="#indian">Indian Olympiad</a>
-
+    <a href="index.html">Home</a>
+    <a href="bdpho.html">BdPhO</a>
+    <a href="bpho.html">BPhO</a>
+    <a href="ipho.html">IPhO</a>
 </nav>
 
-
-<main id="home">
+<main>
 
     <div class="intro">
-
-        <h2>Physics Olympiad Solutions</h2>
-
+        <h2>Welcome to Astron Education</h2>
         <p>
-            Explore challenging Physics problems,
-            watch detailed video solutions and
-            download worksheets for practice.
+            Your learning platform for Physics Olympiad
+            problems, video solutions and worksheets.
         </p>
-
     </div>
 
+    <div class="card">
+        <h2>Bangladesh Physics Olympiad (BdPhO)</h2>
+        <p>
+            Explore national and regional round problems,
+            video solutions and worksheets.
+        </p>
+        <a href="bdpho.html">Explore BdPhO →</a>
+    </div>
 
-    <!-- BANGLADESH PHYSICS OLYMPIAD -->
+    <div class="card">
+        <h2>British Physics Olympiad (BPhO)</h2>
+        <p>
+            Practice BPhO problems and learn through
+            detailed video solutions.
+        </p>
+        <a href="bpho.html">Explore BPhO →</a>
+    </div>
 
-    <section class="category" id="bdpho">
-
-        <h2 class="category-title">
-            Bangladesh Physics Olympiad (BdPhO)
-        </h2>
-
-        <h3>National Round</h3>
-
-
-        <!-- PROBLEM 01 -->
-
-        <div class="problem">
-
-            <h3>Problem 01</h3>
-
-            <p>
-                Watch the complete solution
-                and download the problem worksheet.
-            </p>
-
-            <a class="button video"
-               href="https://youtu.be/ZbrufHI9l7o"
-               target="_blank"
-               rel="noopener">
-               ▶ Watch Video Solution
-            </a>
-
-            <a class="button worksheet"
-               href="https://drive.google.com/file/d/1QfPHMfhUksO9urwcKFJkOttEhyGlRZWY/view"
-               target="_blank"
-               rel="noopener">
-               ↓ View Worksheet PDF
-            </a>
-
-        </div>
-
-
-        <!-- ADD MORE BDPHO PROBLEMS BELOW -->
-
-        <div class="problem">
-
-            <h3>Problem 02</h3>
-
-            <p>
-                Add problem description here.
-            </p>
-
-            <a class="button video"
-               href="YOUR_VIDEO_LINK"
-               target="_blank"
-               rel="noopener">
-               ▶ Watch Video Solution
-            </a>
-
-            <a class="button worksheet"
-               href="YOUR_PDF_LINK"
-               target="_blank"
-               rel="noopener">
-               ↓ View Worksheet PDF
-            </a>
-
-        </div>
-
-
-    </section>
-
-
-
-    <!-- INDIAN PHYSICS OLYMPIAD -->
-
-    <section class="category" id="indian">
-
-        <h2 class="category-title">
-            Indian Physics Olympiad
-        </h2>
-
-        <h3>Previous Year Problems and Solutions</h3>
-
-
-        <!-- INDIAN OLYMPIAD PROBLEM 01 -->
-
-        <div class="problem">
-
-            <h3>Problem 01</h3>
-
-            <p>
-                Add the problem description here.
-            </p>
-
-            <a class="button video"
-               href="YOUR_VIDEO_LINK"
-               target="_blank"
-               rel="noopener">
-               ▶ Watch Video Solution
-            </a>
-
-            <a class="button worksheet"
-               href="YOUR_PDF_LINK"
-               target="_blank"
-               rel="noopener">
-               ↓ View Worksheet PDF
-            </a>
-
-        </div>
-
-
-        <!-- ADD MORE INDIAN OLYMPIAD PROBLEMS BELOW -->
-
-
-    </section>
-
+    <div class="card">
+        <h2>International Physics Olympiad (IPhO)</h2>
+        <p>
+            Explore international Physics Olympiad
+            problems and their solutions.
+        </p>
+        <a href="ipho.html">Explore IPhO →</a>
+    </div>
 
 </main>
 
-
-<!-- FOOTER -->
-
 <footer>
-
     <h3>ASTRON EDUCATION</h3>
-
     <p>Polar Bear Physics Olympiad</p>
-
-    <p>
-        Inspiring the next generation of physicists.
-    </p>
-
+    <p>Learn Physics. Think Beyond.</p>
 </footer>
-
 
 </body>
 </html>
