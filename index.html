@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
 <title>Astron Education | Polar Bear Physics Olympiad</title>
 
 <style>
+
 * {
     box-sizing: border-box;
 }
@@ -19,81 +21,110 @@ body {
     color: #263445;
 }
 
+/* HEADER */
+
 header {
     background: #102c4d;
     color: white;
     text-align: center;
-    padding: 45px 15px;
+    padding: 40px 15px;
 }
 
 header h1 {
     font-size: 32px;
     letter-spacing: 2px;
+    margin: 0;
 }
 
-header h2 {
+header h3 {
     color: #a9d4ff;
-    font-size: 18px;
+    margin: 8px 0;
 }
+
+header p {
+    color: #dce8f5;
+}
+
+/* TOP NAVIGATION */
 
 nav {
     background: #19456e;
-    padding: 15px;
-    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 0 10px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 0 15px;
+    padding: 17px 20px;
+    font-size: 15px;
+    font-weight: bold;
 }
 
+nav a:hover,
+nav a.active {
+    background: #2878ad;
+}
+
+/* MAIN CONTENT */
+
 main {
-    max-width: 900px;
-    margin: 35px auto;
-    padding: 15px;
+    max-width: 950px;
+    margin: 55px auto;
+    padding: 20px;
 }
 
 .intro {
     text-align: center;
-    margin-bottom: 35px;
+    padding: 30px 10px;
 }
 
 .intro h2 {
     color: #163a66;
+    font-size: 28px;
 }
 
-.card {
+.intro p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+.welcome {
     background: white;
-    padding: 28px;
-    margin-bottom: 22px;
+    text-align: center;
+    padding: 40px 20px;
     border-radius: 12px;
-    box-shadow: 0 3px 12px #00000010;
+    box-shadow: 0 3px 15px #0000000c;
 }
 
-.card h2 {
+.welcome h2 {
     color: #163a66;
 }
 
-.card a {
-    display: inline-block;
-    background: #1769aa;
-    color: white;
-    text-decoration: none;
-    padding: 11px 20px;
-    border-radius: 6px;
-    margin-top: 10px;
-}
-
-.card a:hover {
-    background: #104c80;
-}
+/* FOOTER */
 
 footer {
     background: #102c4d;
     color: white;
     text-align: center;
     padding: 25px;
+    margin-top: 70px;
+}
+
+@media(max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        padding: 13px 11px;
+        font-size: 13px;
+    }
+
 }
 
 </style>
@@ -102,61 +133,77 @@ footer {
 <body>
 
 <header>
+
     <h1>ASTRON EDUCATION</h1>
-    <h2>POLAR BEAR PHYSICS OLYMPIAD</h2>
+
+    <h3>POLAR BEAR PHYSICS OLYMPIAD</h3>
+
     <p>Explore Physics. Challenge Yourself. Excel.</p>
+
 </header>
 
+
+<!-- TOP NAVIGATION MENU -->
+
 <nav>
-    <a href="index.html">Home</a>
+
+    <a href="index.html" class="active">Home</a>
+
     <a href="bdpho.html">BdPhO</a>
+
+    <a href="inpho.html">InPhO</a>
+
     <a href="bpho.html">BPhO</a>
+
     <a href="ipho.html">IPhO</a>
+
+    <!-- ADD NEW OLYMPIAD LINKS HERE -->
+
 </nav>
+
 
 <main>
 
     <div class="intro">
+
         <h2>Welcome to Astron Education</h2>
+
         <p>
-            Your learning platform for Physics Olympiad
+            A platform dedicated to Physics Olympiad
             problems, video solutions and worksheets.
         </p>
+
     </div>
 
-    <div class="card">
-        <h2>Bangladesh Physics Olympiad (BdPhO)</h2>
-        <p>
-            Explore national and regional round problems,
-            video solutions and worksheets.
-        </p>
-        <a href="bdpho.html">Explore BdPhO →</a>
-    </div>
 
-    <div class="card">
-        <h2>British Physics Olympiad (BPhO)</h2>
-        <p>
-            Practice BPhO problems and learn through
-            detailed video solutions.
-        </p>
-        <a href="bpho.html">Explore BPhO →</a>
-    </div>
+    <div class="welcome">
 
-    <div class="card">
-        <h2>International Physics Olympiad (IPhO)</h2>
+        <h2>Learn Physics. Think Beyond.</h2>
+
         <p>
-            Explore international Physics Olympiad
-            problems and their solutions.
+            Explore challenging problems,
+            understand their solutions and
+            improve your problem-solving skills.
         </p>
-        <a href="ipho.html">Explore IPhO →</a>
+
+        <p>
+            Select your desired Olympiad
+            from the navigation menu above.
+        </p>
+
     </div>
 
 </main>
 
+
 <footer>
+
     <h3>ASTRON EDUCATION</h3>
+
     <p>Polar Bear Physics Olympiad</p>
-    <p>Learn Physics. Think Beyond.</p>
+
+    <p>Inspiring the next generation of physicists.</p>
+
 </footer>
 
 </body>
